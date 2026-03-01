@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de bord E-commerce</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+
+        .sidebar {
+            height: 100vh;
+            background: #212529;
+        }
+
+        .sidebar a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            padding: 15px;
+        }
+
+        .sidebar a:hover {
+            background: #343a40;
+        }
+
+        .stat-card {
+            border-left: 5px solid #0d6efd;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container-fluid">
+        <div class="row">
+
+            <!-- Sidebar -->
+            <div class="col-md-2  min-vh-100 p-3 sidebar">
+                <h4 class="text-white p-3">Admin Panel</h4>
+                <ul class="nav flex-column">
+                    <li class="nav-item"><a class="nav-link active" href="#">Tableau de bord</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./aconcour.html">Concours</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./candidature.html">Candidatures</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./paiement.html">Paiements</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./generation.html">Génération & Export</a></li>
+                </ul>
+            </div>
+
+            <!-- Main Content -->
+            <div class="col-md-10 p-4">
+
+                <h2 class="mb-4">Tableau de Bord</h2>
+
+                <!-- Statistiques -->
+                <div class="row mb-4">
+                    <div class="col-md-3">
+                        <div class="card stat-card shadow">
+                            <div class="card-body">
+                                <h5>Total Concours</h5>
+                        <h2>12</h2>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3">
+                        <div class="card stat-card shadow">
+                            <div class="card-body">
+                                <h5>Candidatures Validées</h5>
+                        <h2>340</h2>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3">
+                        <div class="card stat-card shadow">
+                            <div class="card-body">
+                                <h5>En attente</h5>
+                        <h2>85</h2>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3">
+                        <div class="card stat-card shadow">
+                            <div class="card-body">
+                                <h5>Refusées</h5>
+                        <h2>20</h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+</body>
+
+</html>

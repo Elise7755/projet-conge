@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+</head>
+
+<body class="container-fluid">
+    <a href="./panel.html" class="btn btn-secondary mb-3">← Retour au Dashboard</a>
+
+    <h3 class="mb-4">
+        <u class="fst-italic">
+            Génération & Export
+        </u>
+    </h3>
+
+    <div class="card p-4">
+
+        <div class="mb-3">
+            <label class="form-label">Sélectionner un concours</label>
+            <select class="form-select">
+                <option>Concours Informatique</option>
+                <option>Concours Mathematiques</option>
+                <option>Concours Médicale</option>
+                <option>Concours Police</option>
+            </select>
+        </div>
+
+        <div class="mb-4 ">
+            <label class="form-label">Statut</label>
+            <select class="form-select">
+                <option>Tous</option>
+                <option>Validés</option>
+                <option>En attente</option>
+            </select>
+        </div>
+
+        <button class="btn btn-primary mb-5 ms-2">Exporter en Excel</button>
+        <button class="btn btn-danger ms-2">Générer PDF</button>
+
+    </div>
+</body>
+
+</html>

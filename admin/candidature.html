@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+</head>
+
+<body class="container-fluid">
+    <a href="./panel.html" class="btn btn-secondary mb-3">← Retour au Dashboard</a>
+
+    <h3 class="mb-4">Gestion des Candidatures</h3>
+
+    <div class="row mb-3">
+        <div class="col-md-3">
+            <input type="text" class="form-control" placeholder="Rechercher...">
+        </div>
+        <div class="col-md-3">
+            <select class="form-select">
+                <option>Statut</option>
+                <option>En attente</option>
+                <option>Validé</option>
+                <option>Refusé</option>
+            </select>
+        </div>
+    </div>
+
+    <table class="table table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Nom</th>
+                <th>Concours</th>
+                <th>Date</th>
+                <th>Statut</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Jean Dupont</td>
+                <td>Informatique</td>
+                <td>02/05/2026</td>
+                <td><span class="badge bg-warning">En attente</span></td>
+                <td>
+                    <button class="btn btn-sm btn-success">Valider</button>
+                    <button class="btn btn-sm btn-danger">Refuser</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>

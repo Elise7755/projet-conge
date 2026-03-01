@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.8-dist/css/bootstrap.min.css">
+
+</head>
+
+<body class="container-fluid">
+    <a href="./panel.html" class="btn btn-secondary mb-3">← Retour au Dashboard</a>
+
+    <h3 class="mb-4">Gestion des Concours</h3>
+
+    <button class="btn btn-primary mb-3">+ Ajouter Concours</button>
+
+    <table class="table table-bordered table-striped">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Titre</th>
+                <th>Date Début</th>
+                <th>Date Fin</th>
+                <th>Frais</th>
+                <th>Statut</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Concours Informatique</td>
+                <td>01/05/2026</td>
+                <td>30/05/2026</td>
+                <td>10000</td>
+                <td><span class="badge bg-success">Actif</span></td>
+                <td class="diplay-flex">
+                    <button class="btn btn-sm btn-warning">Modifier</button>
+                    <button class="btn btn-sm btn-danger">Supprimer</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>

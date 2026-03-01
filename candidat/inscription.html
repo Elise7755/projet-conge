@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscription au concours</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h3 class="card-title text-center mb-4" id="titreConcours">Inscription au concours</h3>
+
+                    <form id="inscriptionForm">
+                        <!-- Champs communs -->
+                        <div class="mb-3">
+                            <label for="nom" class="form-label">Nom complet</label>
+                            <input type="text" class="form-control" id="nom" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+
+                        <!-- Documents spécifiques -->
+                        <div id="documents" class="mb-3">
+                            <label class="form-label">Documents à fournir</label>
+                            <div id="docsContainer">
+                                <p>Chargement des documents requis...</p>
+                            </div>
+                        </div>
+
+                        <a href="create_payment.php" class="btn btn-success">Payer et s’inscrire</a>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    // Récupérer le concours depuis l'URL
+    const urlParams = new URLSearchParams(window.location.search);
+    const concours = urlParams.get('concours');
+
+    const docsContainer = document.getElementById('docsContainer');
+    const titreConcours = document.getElementById('titreConcours');
+
+    const docsParConcours = {
+        math: [
+            {label: 'CV (PDF)', id: 'cvMath'},
+            {label: 'Certificat scolaire', id: 'certificatMath'}
+        ],
+        info: [
+            {label: 'CV (PDF)', id: 'cvInfo'},
+            {label: 'Portfolio / Projets', id: 'portfolio'}
+        ],
+        physique: [
+            {label: 'CV (PDF)', id: 'cvPhysique'},
+            {label: 'Attestation médicale', id: 'attestation'}
+        ]
+    };
+
+    if (concours && docsParConcours[concours]) {
+        // Mettre à jour le titre
+        titreConcours.textContent = `Inscription au concours ${concours.charAt(0).toUpperCase() + concours.slice(1)}`;
+
+        // Ajouter les champs de documents
+        let html = '';
+        docsParConcours[concours].forEach(doc => {
+            html += `<label for="${doc.id}" class="form-label">${doc.label}</label>
+                     <input type="file" class="form-control mb-2" id="${doc.id}" required>`;
+        });
+        docsContainer.innerHTML = html;
+    } else {
+        docsContainer.innerHTML = '<p>Concours invalide ou non sélectionné.</p>';
+    }
+</script>
+
+</body>
+</html>
